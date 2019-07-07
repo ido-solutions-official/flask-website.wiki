@@ -1,6 +1,6 @@
 #Quick start
 
-**STEP 1 :** first make sure we have **Flask** installed. Using `pip` simply run this command in the terminal
+**STEP 1 :** first make sure we have **Flask** installed. By using `pip`, simply run this command in the terminal
 
 `pip install Flask`
 
