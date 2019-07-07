@@ -28,6 +28,9 @@ we should have the following structure.
 and we should have these responses
 
 ```
+.
+..
+...
  * Serving Flask app "app" (lazy loading)
  * Environment: development
  * Debug mode: on
