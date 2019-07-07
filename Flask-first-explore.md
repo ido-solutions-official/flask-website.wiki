@@ -16,7 +16,7 @@ This guide will follow the same structure in git repository
 
 ***
 
-# Set up Development ENV
+# Explore Development ENV
 
 let's take a look in `config` folder
 
@@ -52,4 +52,10 @@ class Development(object):
   def __init__(self):
     pass;
 ```
-By setting `DEBUG = True`, This will show errors' details when something went wrong
+By setting `DEBUG = True`, This will show errors' details when something went wrong. ENV settings will be called by `app.py` which will be explained later.
+
+***
+
+# Explore Home page
+
+** not finished **
